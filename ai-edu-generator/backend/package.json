@@ -1,0 +1,25 @@
+
+{
+  "name": "edu-ai-proxy",
+  "version": "1.0.0",
+  "description": "API Proxy for Educational AI Content Generator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["api", "proxy", "openai", "gemini", "education", "arabic"],
+  "author": "Educational AI Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "dotenv": "^16.3.1",
+    "axios": "^1.5.0",
+    "express-rate-limit": "^6.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
